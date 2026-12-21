@@ -92,15 +92,15 @@ Credit-Card-Fraud-Detection/
 │
 ├── data/
 │   ├── raw/
+│   │   └── .gitkeep
 │   └── processed/
+│       └── .gitkeep
 │
 ├── models/
+│   └── .gitkeep
 │
 ├── notebooks/
 │   └── 01_exploratory_data_analysis.ipynb
-│
-├── reports/
-│   └── figures/
 │
 ├── src/
 │   ├── check_dataset.py
@@ -116,39 +116,55 @@ Credit-Card-Fraud-Detection/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Sowmyapappu19/Credit-Card-Fraud-Detection.git
+```
+
+### 2. Navigate into the project folder
+
+```bash
 cd Credit-Card-Fraud-Detection
 ```
 
-### 2. Create a virtual environment
+### 3. Create a virtual environment
 
 ```bash
 python -m venv venv
 ```
 
-### 3. Activate the environment
+### 4. Activate the environment
 
-Windows Command Prompt:
+**Windows PowerShell:**
 
-```bash
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+**Windows Command Prompt:**
+
+```cmd
 venv\Scripts\activate.bat
 ```
 
-### 4. Install dependencies
+### 5. Install dependencies
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-### 5. Download and place the dataset
+### 6. Download and place the dataset
 
-Place `creditcard.csv` inside:
+Download the Credit Card Fraud Detection dataset from Kaggle:
 
-```text
-data/raw/
-```
+https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
 
-### 6. Run the training script
+Extract the downloaded ZIP file and place `creditcard.csv` inside the following location:
+
+`data/raw/creditcard.csv`
+
+The dataset is not included in this GitHub repository and must be downloaded separately.
+
+
+### 7. Run the training script
 
 ```bash
 python src/train_model.py
