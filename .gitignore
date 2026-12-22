@@ -27,3 +27,6 @@ data/processed/*
 # Trained model files
 models/*
 !models/.gitkeep
+# Generated sample transaction and prediction files
+data/new_transactions.csv
+reports/prediction_results.csv
