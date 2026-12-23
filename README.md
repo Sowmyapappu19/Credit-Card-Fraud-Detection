@@ -106,8 +106,10 @@ Credit-Card-Fraud-Detection/
 │
 ├── src/
 │   ├── check_dataset.py
-│   └── train_model.py
+│   ├── train_model.py
+│   └── predict.py
 │
+├── create_sample_input.py
 ├── .gitignore
 ├── README.md
 └── requirements.txt
