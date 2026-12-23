@@ -76,6 +76,19 @@ Random Forest performed better across all five reported metrics in this experime
 
 At a classification threshold of 0.40, Random Forest identified 74 of the 95 fraudulent transactions in the test set, with 9 legitimate transactions incorrectly classified as fraudulent.
 
+### Random Forest Confusion Matrix
+
+| Actual / Predicted | Legitimate | Fraudulent |
+|---|---:|---:|
+| Legitimate | 56,642 | 9 |
+| Fraudulent | 21 | 74 |
+
+- True Negatives (TN): 56,642
+- False Positives (FP): 9
+- False Negatives (FN): 21
+- True Positives (TP): 74
+
+
 ## Technologies Used
 
 - Python
@@ -225,3 +238,4 @@ The input CSV must contain the 30 expected transaction features (`Time`, `V1`–
 - The dataset contains anonymized features, limiting direct interpretation of individual PCA features.
 - The project uses a historical dataset and does not represent a real-time production fraud detection system.
 - Model performance on this dataset does not guarantee performance on new or real-world transactions.
+- Sample prediction records are derived from the original dataset for demonstration purposes and are not an independent evaluation of model performance.
