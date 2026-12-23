@@ -49,6 +49,8 @@ The dataset is not included in this repository.
 7. **Threshold Selection:** Compared classification thresholds using validation data and selected 0.40 for Random Forest based on F1-score.
 8. **Evaluation:** Evaluated both models using an untouched test dataset.
 9. **Feature Importance:** Examined the Random Forest model's feature importance values.
+10. **Sample Data Generation:** Generated sample transaction data for testing the trained model.
+11. **Prediction:** Used the trained Random Forest model to predict fraud probabilities and classify transactions.
 
 ## Models Used
 
@@ -169,6 +171,42 @@ The dataset is not included in this GitHub repository and must be downloaded sep
 ```bash
 python src/train_model.py
 ```
+## How to Make Predictions
+
+After training the models, follow these steps to generate predictions for transaction data.
+
+### 1. Generate sample transaction data
+
+Run the following command from the project root directory:
+
+```bash
+python create_sample_input.py
+```
+
+This creates `data/new_transactions.csv` containing sample transaction records.
+
+### 2. Run the prediction script
+
+Execute:
+
+```bash
+python src/predict.py
+```
+
+The script loads the trained Random Forest model, calculates fraud probabilities, and classifies transactions using a threshold of 0.40.
+
+### 3. View prediction results
+
+The prediction results are saved to:
+
+`reports/prediction_results.csv`
+
+The output contains:
+
+- **Fraud_Probability:** Estimated probability that a transaction is fraudulent.
+- **Prediction:** Final classification (`0` = Legitimate, `1` = Fraudulent).
+
+The input CSV must contain the 30 expected transaction features (`Time`, `V1`–`V28`, and `Amount`) in the correct order.
 
 ## Key Learning Outcomes
 
